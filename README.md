@@ -1,4 +1,4 @@
-# <img src="assets/dance_logo.png" alt="DANCE Logo" width="50"/> DANCE: Disentangled Concepts Speak Louder Than Words – Explainable Video Action Recognition 
+# <img src="assets/dance_logo.png" alt="DANCE Logo" width="50"/> Disentangled Concepts Speak Louder Than Words: Explainable Video Action Recognition (A.K.A. DANCE)
 ### NeurIPS 2025 <img src="assets/spotlight.png" alt="DANCE Logo" width="18"/>Spotlight
 
 [![Conference](https://img.shields.io/badge/NeurIPS-2025-red)]() [![Project Page](https://img.shields.io/badge/Project-Page-green)](https://jong980812.github.io/DANCE/) [![Lab](https://img.shields.io/badge/Vision%20and%20Learning-Lab-orange)](https://vll.khu.ac.kr/)  [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)]() ![visitor badge](https://visitor-badge.laobi.icu/badge?page_id=your_github_username.DANCE)
@@ -156,8 +156,8 @@ Evaluation scripts and concept intervention scripts are included in:
 
 ```bibtex
 @inproceedings{,
-  title={DANCE: Disentangled Concepts Speak Louder Than Words – Explainable Video Action Recognition},
-  author={},
+  title={Disentangled Concepts Speak Louder Than Words: Explainable Video Action Recognition},
+  author={Lee, Jongseo and Lee, Wooil and Park, Gyeong-Moon and Kim, Seong Tae and Choi, Jinwoo},
   booktitle={NeurIPS},
   year={2025}
 }
